@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اليمان | مستشار حلول الذكاء الاصطناعي والأتمتة</title>
+<meta name="description" content="الموقع الشخصي لـ اليمان: مواقع ذكية، أتمتة الأعمال بالذكاء الاصطناعي، وصناعة المحتوى البصري والإعلاني.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Cairo:wght@700;900&family=El+Messiri:wght@500;600;700&family=Outfit:wght@500;600&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+
+<header class="nav" id="nav">
+  <button class="nav-toggle" id="navToggle" aria-label="القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
+  <nav class="links" id="links">
+    <a href="#home" class="active">الرئيسية</a>
+    <a href="#about">من أنا</a>
+    <a href="#projects">المشاريع</a>
+    <a href="#skills">الشهادات والمهارات</a>
+    <a href="#contact">تواصل معي</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="avatar" aria-hidden="true">
+      <!-- لاستبدالها بصورتك: <img src="me.jpg" alt="اليمان"> -->
+      <svg class="yg" viewBox="161 234 990 990" role="img" aria-label="YG - AI and Automation Solutions Consultant" dir="ltr">
+        <defs>
+          <path id="ygArcL" d="M422.0 1018.5A372 372 0 0 1 397.7 461.8"/>
+          <path id="ygArcT" d="M412.0 448.6A372 372 0 0 1 964.5 521.4"/>
+        </defs>
+        <text class="yg-arc"><textPath href="#ygArcL" startOffset="50%" text-anchor="middle">AI and Automation</textPath></text>
+        <text class="yg-arc"><textPath href="#ygArcT" startOffset="50%" text-anchor="middle">Solutions Consultant</textPath></text>
+        <path class="yg-star" transform="translate(398.1 447.8)" d="M0,-17 L4,-4 L17,0 L4,4 L0,17 L-4,4 L-17,0 L-4,-4Z"/>
+        <path class="yg-star" transform="translate(978.2 524.2)" d="M0,-17 L4,-4 L17,0 L4,4 L0,17 L-4,4 L-17,0 L-4,-4Z"/>
+        <path class="yg-star" transform="translate(417.8 1027.9)" d="M0,-17 L4,-4 L17,0 L4,4 L0,17 L-4,4 L-17,0 L-4,-4Z"/>
+        <path fill="#14b8a6" d="M397.1 1116.0L397.5 1115.0L406.0 1107.3L723.0 790.0L743.5 770.0L744.4 768.0L744.4 752.0L743.2 750.0L743.1 749.0L743.4 745.0L744.4 740.0L744.1 709.0L744.5 707.0L858.4 522.0L858.9 521.0L858.7 520.0L857.0 519.4L807.0 519.5L805.0 519.8L804.0 520.6L721.0 655.5L719.0 658.6L718.0 659.0L655.2 565.0L647.7 556.0L642.1 550.0L633.0 541.5L626.0 535.9L619.0 531.3L611.0 526.9L603.0 523.7L591.0 520.7L578.0 519.6L517.0 519.5L515.9 520.0L515.2 522.0L515.3 548.0L517.0 549.2L527.0 550.2L530.6 551.0L537.0 553.8L542.2 557.0L546.3 560.0L555.0 567.8L568.2 582.0L578.6 595.0L580.2 598.0L587.6 609.0L589.0 610.4L590.9 614.0L661.5 720.0L661.6 826.0L658.0 830.5L595.0 898.6L591.0 903.8L583.8 911.0L402.0 1108.8L396.8 1115.0L396.3 1116.0Z"/>
+        <path fill="#ffffff" d="M883.7 1027.0L899.0 1025.6L919.0 1022.6L933.0 1019.5L948.0 1015.2L964.0 1009.1L976.0 1003.5L989.6 996.0L997.1 991.0L997.2 964.0L997.6 963.0L997.8 888.0L998.6 887.0L998.9 883.0L999.6 882.0L999.7 880.0L1000.6 879.0L1000.8 877.0L1003.6 873.0L1004.0 871.6L1006.8 869.0L1010.0 867.3L1014.0 866.5L1025.0 866.4L1027.0 865.9L1027.4 864.0L1027.4 835.0L1026.0 833.9L1004.0 834.0L982.0 835.4L981.0 836.0L971.0 837.4L970.0 838.1L966.0 838.4L965.0 839.1L960.0 840.3L959.0 841.2L957.0 841.3L956.0 842.1L954.0 842.4L951.0 844.2L946.0 846.3L945.0 847.2L944.0 847.4L942.0 849.1L941.0 849.4L937.0 853.0L936.0 853.3L930.4 859.0L930.1 860.0L926.4 864.0L922.4 870.0L922.3 871.0L921.4 872.0L920.2 875.0L919.4 876.0L919.2 878.0L917.4 881.0L917.1 884.0L916.4 885.0L916.2 889.0L915.3 890.0L915.1 899.0L915.2 900.0L916.1 901.0L914.4 905.0L914.3 908.0L915.0 909.0L914.3 910.0L914.2 912.0L914.4 963.0L914.9 964.0L914.6 979.0L911.0 980.6L901.0 983.5L895.0 985.0L887.0 986.3L867.4 988.0L856.0 987.9L846.0 987.0L836.0 985.0L827.0 982.0L820.3 979.0L815.0 976.0L808.0 971.1L800.0 964.0L790.8 953.0L784.7 943.0L779.0 929.5L775.6 919.0L772.8 907.0L769.9 889.0L768.1 866.0L767.8 844.0L768.5 827.0L769.8 814.0L770.5 811.0L771.0 809.9L824.0 752.1L856.0 718.0L863.0 717.8L876.0 718.5L887.0 720.2L894.5 722.0L903.0 724.9L909.5 728.0L914.4 731.0L922.0 736.8L928.0 742.9L934.0 751.0L937.0 756.1L943.0 769.1L946.1 778.0L949.2 790.0L950.9 799.0L952.0 800.5L983.0 800.7L983.9 800.0L984.4 799.0L984.4 787.0L983.8 768.0L982.2 749.0L980.6 741.0L977.7 732.0L975.0 726.0L970.0 718.3L963.0 711.1L955.7 705.0L947.0 699.2L939.0 694.8L929.0 690.1L919.0 686.3L908.0 682.9L891.7 679.0L920.0 647.6L1063.0 492.3L1067.4 487.0L1067.0 486.7L1060.9 492.0L1057.0 496.4L1053.0 499.9L682.5 871.0L682.6 875.0L684.6 887.0L688.7 903.0L694.9 920.0L703.7 938.0L714.0 954.2L725.8 969.0L737.0 980.4L750.0 991.4L763.0 1000.4L779.0 1009.3L796.0 1016.5L811.0 1021.3L824.0 1024.3L845.0 1027.1L864.0 1027.6Z"/>
+      </svg>
+    </div>
+    <div class="cta">
+      <a href="#projects" class="btn primary">استكشف المشاريع</a>
+      <a href="#contact" class="btn ghost">تواصل معي</a>
+      <a href="#about" class="btn primary">من أنا</a>
+    </div>
+    <p class="hello">أهلاً بك، أنا</p>
+    <h1 class="name">اليمان</h1>
+    <p class="role">مستشار حلول الذكاء الاصطناعي والأتمتة</p>
+    <p class="lead">أبني مواقع ذكية، وأربط الأدوات ببعضها ليعمل نشاطك التجاري بدون توقف، وأصنع محتوى بصرياً يوصل رسالتك بوضوح.</p>
+  </section>
+
+  <section class="net" aria-hidden="true"><canvas id="net"></canvas></section>
+
+  <section class="section" id="about">
+    <div class="wrap">
+      <h2 class="title">من أنا</h2>
+      <p class="about-text">أعمل مع أصحاب المشاريع الصغيرة على تحويل الأعمال اليدوية المتكررة إلى أنظمة تعمل تلقائياً. أبدأ بفهم طريقة عملك، ثم أختار الأداة المناسبة: موقع، أو سير عمل مؤتمت، أو حملة بصرية. هدفي حل واضح وقابل للاستخدام من اليوم الأول.</p>
+      <div class="cards">
+        <article class="card">
+          <svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3M7 9l-2 2 2 2M17 9l2 2-2 2M13.5 8l-3 6"/></svg>
+          <h3>تطوير المواقع الذكية</h3>
+          <p>مواقع سريعة ومتجاوبة مع كل الشاشات، مدعومة بأدوات ذكاء اصطناعي تخدم الزائر.</p>
+        </article>
+        <article class="card">
+          <svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.5 6h7M7 8.2l3.8 7.6M17 8.2l-3.8 7.6"/></svg>
+          <h3>أتمتة الأعمال بالذكاء الاصطناعي</h3>
+          <p>ربط التطبيقات وبناء سير عمل يرد ويصنف وينفذ المهام دون تدخل يدوي.</p>
+        </article>
+        <article class="card">
+          <svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="1.8"/><path d="M21 16l-5-5-8 8M14 3v0"/></svg>
+          <h3>صناعة المحتوى البصري والإعلاني</h3>
+          <p>صور وفيديوهات إعلانية بهوية موحدة، جاهزة للنشر على منصات التواصل.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="projects">
+    <div class="wrap">
+      <h2 class="title">المشاريع</h2>
+      <p class="sub">ثلاثة مشاريع تظهر طريقة عملي من الفكرة إلى النتيجة.</p>
+
+      <article class="project" data-gallery>
+        <div class="p-info">
+          <span class="p-num">01</span>
+          <h3>موقع آفاق التسوق</h3>
+          <p>متجر إلكتروني بواجهة عربية سريعة، يعرض المنتجات بوضوح ويسهّل الوصول إلى الطلب من الجوال.</p>
+          <ul class="badges"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>تصميم متجاوب</li></ul>
+          <ol class="flow" aria-label="سير العمل">
+            <li>تحليل الاحتياج</li><li>تصميم الواجهة</li><li>البرمجة</li><li>الاختبار والنشر</li>
+          </ol>
+        </div>
+        <div class="gallery">
+          <div class="slides">
+            <figure class="slide on"><div class="mock m-shop"><i></i><i></i><i></i><b></b></div><figcaption>الصفحة الرئيسية وعرض المنتجات</figcaption></figure>
+            <figure class="slide"><div class="mock m-shop2"><b></b><i></i><i></i></div><figcaption>صفحة تفاصيل المنتج</figcaption></figure>
+            <figure class="slide"><div class="mock m-phone"><b></b><i></i><i></i></div><figcaption>نسخة الجوال</figcaption></figure>
+          </div>
+          <div class="g-ctrl"><button class="prev" aria-label="السابق">›</button><div class="dots"></div><button class="next" aria-label="التالي">‹</button></div>
+        </div>
+      </article>
+
+      <article class="project" data-gallery>
+        <div class="p-info">
+          <span class="p-num">02</span>
+          <h3>نظام خدمة العملاء الآلي 24/7</h3>
+          <p>نظام يرد على استفسارات العملاء في أي وقت، ويحوّل الحالات المعقدة إلى صاحب العمل مع ملخص جاهز.</p>
+          <ul class="badges"><li>Make</li><li>Gemini</li><li>Webhooks</li><li>الأتمتة</li></ul>
+          <ol class="flow" aria-label="سير العمل">
+            <li>رسالة العميل</li><li>Make يستقبلها</li><li>Gemini يحلل ويرد</li><li>تحويل أو إغلاق</li>
+          </ol>
+        </div>
+        <div class="gallery">
+          <div class="slides">
+            <figure class="slide on"><div class="mock m-chat"><i></i><i></i><i></i><b></b></div><figcaption>محادثة العميل والرد الآلي</figcaption></figure>
+            <figure class="slide"><div class="mock m-nodes"><i></i><i></i><i></i></div><figcaption>مخطط السيناريو في Make</figcaption></figure>
+            <figure class="slide"><div class="mock m-report"><b></b><i></i><i></i></div><figcaption>ملخص الحالات المحوّلة</figcaption></figure>
+          </div>
+          <div class="g-ctrl"><button class="prev" aria-label="السابق">›</button><div class="dots"></div><button class="next" aria-label="التالي">‹</button></div>
+        </div>
+      </article>
+
+      <article class="project" data-gallery>
+        <div class="p-info">
+          <span class="p-num">03</span>
+          <h3>حملات الصور والفيديو الإعلانية</h3>
+          <p>سلسلة محتوى إعلاني بصري بهوية متسقة، من الفكرة والنص إلى الصورة والفيديو القصير.</p>
+          <ul class="badges"><li>توليد الصور</li><li>مونتاج</li><li>هندسة الأوامر</li><li>هوية بصرية</li></ul>
+          <ol class="flow" aria-label="سير العمل">
+            <li>فكرة الحملة</li><li>كتابة الأوامر</li><li>توليد وتحسين</li><li>تصدير للمنصات</li>
+          </ol>
+        </div>
+        <div class="gallery">
+          <div class="slides">
+            <figure class="slide on"><div class="mock m-ad"><b></b><i></i></div><figcaption>إعلان صورة لمنتج</figcaption></figure>
+            <figure class="slide"><div class="mock m-video"><b></b><i></i></div><figcaption>فيديو قصير عمودي</figcaption></figure>
+            <figure class="slide"><div class="mock m-set"><i></i><i></i><i></i><i></i></div><figcaption>مجموعة منشورات بهوية موحدة</figcaption></figure>
+          </div>
+          <div class="g-ctrl"><button class="prev" aria-label="السابق">›</button><div class="dots"></div><button class="next" aria-label="التالي">‹</button></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="skills">
+    <div class="wrap">
+      <h2 class="title">الشهادات والمهارات</h2>
+      <div class="filters" role="group" aria-label="تصفية الإنجازات">
+        <button class="chip on" data-f="all">الكل</button>
+        <button class="chip" data-f="web">تطوير الويب</button>
+        <button class="chip" data-f="auto">الأتمتة</button>
+        <button class="chip" data-f="prompt">هندسة الأوامر</button>
+        <button class="chip" data-f="design">التصميم البصري</button>
+      </div>
+      <div class="grid" id="achGrid">
+        <article class="ach" data-c="web"><span class="tag">تطوير الويب</span><h3>أساسيات HTML وCSS وJavaScript</h3><p>بناء صفحات متجاوبة وتفاعلية من الصفر.</p></article>
+        <article class="ach" data-c="web"><span class="tag">تطوير الويب</span><h3>تصميم واجهات المستخدم</h3><p>تنظيم المحتوى والألوان والخطوط لتجربة مريحة.</p></article>
+        <article class="ach" data-c="auto"><span class="tag">الأتمتة</span><h3>الأتمتة باستخدام Make</h3><p>سيناريوهات تربط البريد والنماذج والمراسلة.</p></article>
+        <article class="ach" data-c="auto"><span class="tag">الأتمتة</span><h3>روبوتات المحادثة بـ Gemini</h3><p>ردود تلقائية دقيقة مع تحويل الحالات الصعبة.</p></article>
+        <article class="ach" data-c="prompt"><span class="tag">هندسة الأوامر</span><h3>كتابة أوامر احترافية</h3><p>أوامر واضحة تعطي نتائج ثابتة وقابلة للتكرار.</p></article>
+        <article class="ach" data-c="prompt"><span class="tag">هندسة الأوامر</span><h3>تقييم مخرجات النماذج</h3><p>مراجعة الأجوبة وتحسين التعليمات خطوة بخطوة.</p></article>
+        <article class="ach" data-c="design"><span class="tag">التصميم البصري</span><h3>تصميم الإعلانات والمنشورات</h3><p>قوالب بصرية موحدة لمنصات التواصل.</p></article>
+        <article class="ach" data-c="design"><span class="tag">التصميم البصري</span><h3>إنتاج الفيديو القصير</h3><p>مقاطع إعلانية عمودية بإيقاع سريع.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap narrow">
+      <h2 class="title">تواصل معي</h2>
+      <p class="sub">أخبرني بما تحتاجه، وسأرد عليك في أقرب وقت.</p>
+      <div class="quick">
+        <a class="q" href="mailto:hello@example.com">البريد الإلكتروني</a>
+        <a class="q" href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a>
+        <a class="q" href="https://wa.me/00000000000" target="_blank" rel="noopener">واتساب</a>
+      </div>
+      <form class="form" id="contactForm" novalidate>
+        <label>الاسم<input type="text" name="name" required autocomplete="name"></label>
+        <label>البريد الإلكتروني<input type="email" name="email" required autocomplete="email" dir="ltr"></label>
+        <label>رسالتك<textarea name="msg" rows="5" required></textarea></label>
+        <button type="submit" class="btn primary">أرسل الرسالة</button>
+        <p class="status" id="formStatus" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">© <span id="yr"></span> اليمان. جميع الحقوق محفوظة.</footer>
+<script src="main.js"></script>
+</body>
+</html>
