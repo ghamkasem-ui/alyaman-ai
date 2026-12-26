@@ -203,7 +203,7 @@
   }));
 
   /* ===== 5. Contact form (opens the visitor's email app) ===== */
-      const WEBHOOK_URL = 'https://make.com';
+     const WEBHOOK_URL = 'https://hook.eu1.make.com/6u01kmpra21ahtiqy1syititk76qaatm';
   const form = document.getElementById('contactForm');
   const status = document.getElementById('formStatus');
   form.addEventListener('submit', e => {
@@ -216,12 +216,16 @@
     });
     status.classList.toggle('err', !ok);
     if (!ok) { status.textContent = 'أكمل الحقول المطلوبة وتأكد من صحة البريد الإلكتروني.'; return; }
-    const d = new FormData(form);
-    const fullUrl = `${WEBHOOK_URL}?name=${encodeURIComponent(d.get('name') + ' (' + d.get('email') + ')')}&message=${encodeURIComponent(d.get('msg'))}`;
+     const inputs = form.querySelectorAll('input, textarea');
+    const uName = inputs[0] ? inputs[0].value.trim() : '';
+    const uEmail = inputs[1] ? inputs[1].value.trim() : '';
+    const uMsg = inputs[2] ? inputs[2].value.trim() : '';
+    const fullUrl = `${WEBHOOK_URL}?name=${encodeURIComponent(uName + ' (' + uEmail + ')')}&message=${encodeURIComponent(uMsg)}`;
     fetch(fullUrl, { mode: 'no-cors' }).then(() => {
       status.textContent = 'شكراً لتواصلك مع اليمان! تم استلام رسالتك بنجاح وسأرد عليك قريباً.';
       form.reset();
     });
+
   });
 
   /* ===== 6. Global network band: the photo with live arcs between its glowing nodes ===== */
