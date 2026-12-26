@@ -220,7 +220,7 @@
     const uName = inputs[0] ? inputs[0].value.trim() : '';
     const uEmail = inputs[1] ? inputs[1].value.trim() : '';
     const uMsg = inputs[2] ? inputs[2].value.trim() : '';
-    const fullUrl = `${WEBHOOK_URL}?name=${encodeURIComponent(uName + ' (' + uEmail + ')')}&message=${encodeURIComponent(uMsg)}`;
+   const fullUrl = WEBHOOK_URL + '?name=' + encodeURIComponent(uName + ' (' + uEmail + ')') + '&message=' + encodeURIComponent(uMsg);
     fetch(fullUrl, { mode: 'no-cors' }).then(() => {
       status.textContent = 'شكراً لتواصلك مع اليمان! تم استلام رسالتك بنجاح وسأرد عليك قريباً.';
       form.reset();
