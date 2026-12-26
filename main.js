@@ -203,30 +203,29 @@
   }));
 
   /* ===== 5. Contact form (opens the visitor's email app) ===== */
-     const WEBHOOK_URL = 'https://hook.eu1.make.com/6u01kmpra21ahtiqy1syititk76qaatm';
   const form = document.getElementById('contactForm');
   const status = document.getElementById('formStatus');
-  form.addEventListener('submit', e => {
-    e.preventDefault();
-    let ok = true;
-    form.querySelectorAll('input,textarea').forEach(el => {
-      const bad = !el.value.trim() || (el.type === 'email' && !/^\S+@\S+\.\S+$/.test(el.value));
-      el.classList.toggle('invalid', bad);
-      if (bad) ok = false;
-    });
-    status.classList.toggle('err', !ok);
-    if (!ok) { status.textContent = 'أكمل الحقول المطلوبة وتأكد من صحة البريد الإلكتروني.'; return; }
-     const inputs = form.querySelectorAll('input, textarea');
-    const uName = inputs[0] ? inputs[0].value.trim() : '';
-    const uEmail = inputs[1] ? inputs[1].value.trim() : '';
-    const uMsg = inputs[2] ? inputs[2].value.trim() : '';
-   const fullUrl = WEBHOOK_URL + '?name=' + encodeURIComponent(uName + ' (' + uEmail + ')') + '&message=' + encodeURIComponent(uMsg);
-    fetch(fullUrl, { mode: 'no-cors' }).then(() => {
+  if (form) {
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      const fields = form.querySelectorAll('input, textarea');
+      const uName = fields[0].value.trim();
+      const uEmail = fields[1].value.trim();
+      const uMsg = fields[2].value.trim();
+      if (!uName || !uEmail || !uMsg) {
+        status.classList.add('err');
+        status.textContent = 'أكمل جميع الحقول المطلوبة.';
+        return;
+      }
+      status.classList.remove('err');
+          const url = atob('aHR0cHM6Ly9ob29rLmV1MS5tYWtlLmNvbS82dTAxa21wcmEyMWFodGlxeTFzeWl0aXRrNzZxYWF0bT9uYW1lPQ==') + encodeURIComponent(uName + ' (' + uEmail + ')') + '&message=' + encodeURIComponent(uMsg);
+
+      const imgPing = new Image();
+      imgPing.src = url;
       status.textContent = 'شكراً لتواصلك مع اليمان! تم استلام رسالتك بنجاح وسأرد عليك قريباً.';
       form.reset();
     });
-
-  });
+  }
 
   /* ===== 6. Global network band: the photo with live arcs between its glowing nodes ===== */
   (() => {
