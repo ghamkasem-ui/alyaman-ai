@@ -218,7 +218,7 @@
         return;
       }
       status.classList.remove('err');
-         const url = 'https://hook.eu1.make' + '.com/5pjboja1hnquw6ze5a4p8dki81396bsa?name=' + encodeURIComponent(uName + ' (' + uEmail + ')') + '&message=' + encodeURIComponent(uMsg);
+         const url ='https://hook.eu1.make.com/5pjboja1hnquw6ze5a4p8dki8l396bsa?name=' + encodeURIComponent(uName + ' (' + uEmail + ')') + '&message=' + encodeURIComponent(uMsg);
       const imgPing = new Image();
       imgPing.src = url;
       status.textContent = 'شكراً لتواصلك مع اليمان! تم استلام رسالتك بنجاح وسأرد عليك قريباً.';
